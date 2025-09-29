@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard - PItsi</title>
+    
+    <link rel="stylesheet" href="../assets/css/pico.css">
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+  </head>
+  <body>
+    
+    <div class="container">
+      
+      <nav>
+        <ul>
+          <li><strong>PItsi</strong></li>
+        </ul>
+        <ul>
+          <li>
+            <details role="list" dir="rtl">
+              <summary aria-haspopup="listbox" role="link">Mi Perfil</summary>
+              <ul role="listbox">
+                <li><a href="#">Configuración</a></li>
+                <li><a href="index.html">Cerrar Sesión</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="grid">
+
+        <aside>
+          <nav>
+            <ul>
+              <li><a href="#" class="secondary" aria-current="page">Dashboard</a></li>
+              <li><a href="#" class="secondary">Mis Viajes</a></li>
+              <li><a href="#" class="secondary">Calendario</a></li>
+              <li><a href="#" class="secondary">Perfil</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <main>
+          <div class="main-header">
+            <hgroup>
+              <h2>¡Hola de nuevo!</h2>
+              <p>Aquí tienes un resumen de tu actividad.</p>
+            </hgroup>
+            <a role="button" href="#" class="contrast">+ Crear Nuevo Viaje</a>
+          </div>
+
+          <div class="grid">
+            <article><h6>Viajes Próximos</h6><p><strong>3</strong></p></article>
+            <article><h6>Alertas</h6><p><strong>1</strong></p></article>
+            <article><h6>Invitaciones</h6><p><strong>2</strong></p></article>
+          </div>
+          
+          <hr>
+
+          <div class="grid">
+            
+            <section style="grid-column: span 2;">
+              <h3>Mis Viajes Activos</h3>
+              <div class="grid">
+                <article>
+                  <div class="card-image"><img src="../assets/images/japan.jpg" alt="Viaje a Japón"></div>
+                  <hgroup>
+                    <h4>Viaje a Japón</h4>
+                    <p>Fechas: 10-25 Oct</p>
+                  </hgroup>
+                  <label for="progress1">Planificación: 75%</label>
+                  <progress id="progress1" value="75" max="100"></progress>
+                  <div class="card-actions">
+                    <a href="#" role="button" class="secondary outline">Editar</a>
+                    <a href="itinerario-japon.html" role="button">Ver Itinerario</a>
+                  </div>
+                </article>
+
+                <article>
+                  <div class="card-image"><img src="../assets/images/beach.jpg" alt="Fin de semana en la playa"></div>
+                  <hgroup>
+                    <h4>Fin de semana en la playa</h4>
+                    <p>Fechas: 15-17 Nov</p>
+                  </hgroup>
+                  <label for="progress2">Planificación: 40%</label>
+                  <progress id="progress2" value="40" max="100"></progress>
+                  <div class="card-actions">
+                    <a href="#" role="button" class="secondary outline">Editar</a>
+                    <a href="#" role="button">Ver Itinerario</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            
+            <section class="event-list">
+              <h3>Próximos Eventos</h3>
+              <article>
+                <ul>
+                  <li><strong>Vuelo a Tokio</strong><br><small>En 12 días - Viaje a Japón</small></li>
+                  <li><strong>Check-in Hotel Hilton</strong><br><small>En 12 días - Viaje a Japón</small></li>
+                  <li><strong>Reserva de coche</strong><br><small>En 47 días - Fin de semana...</small></li>
+                  <li><strong>Tour gastronómico</strong><br><small>En 14 días - Viaje a Japón</small></li>
+                </ul>
+              </article>
+            </section>
+
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

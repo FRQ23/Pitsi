@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Itinerario - Viaje a Japón - PItsi</title>
+    
+    <link rel="stylesheet" href="../assets/css/pico.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  </head>
+  <body>
+    
+    <div class="container">
+      
+      <nav>
+        <ul>
+          <li><strong>PItsi</strong></li>
+        </ul>
+        <ul>
+          <li><a href="dashboard.html" class="secondary">← Volver al Dashboard</a></li>
+          <li>
+            <details role="list" dir="rtl">
+              <summary aria-haspopup="listbox" role="link">Mi Perfil</summary>
+              <ul role="listbox">
+                <li><a href="#">Configuración</a></li>
+                <li><a href="index.html">Cerrar Sesión</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="grid">
+
+        <aside>
+          <nav>
+            <ul>
+              <li><a href="dashboard.html" class="secondary">Dashboard</a></li>
+              <li><a href="#" class="secondary">Mis Viajes</a></li>
+              <li><a href="#" class="secondary">Calendario</a></li>
+              <li><a href="#" class="secondary">Perfil</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <main>
+          <!-- Cabecera del itinerario -->
+          <div class="itinerary-header">
+            <div class="trip-hero">
+              <img src="../assets/images/japan.jpg" alt="Viaje a Japón" class="hero-image">
+              <div class="hero-content">
+                <hgroup>
+                  <h1>Viaje a Japón</h1>
+                  <p>10 - 25 Octubre 2025 • 16 días</p>
+                </hgroup>
+                <div class="trip-status">
+                  <label for="progress">Planificación: 75%</label>
+                  <progress id="progress" value="75" max="100"></progress>
+                </div>
+              </div>
+            </div>
+            
+            <div class="trip-actions">
+              <a href="#" role="button" class="secondary outline">Editar Viaje</a>
+              <a href="#" role="button" class="contrast">Compartir</a>
+              <a href="#" role="button">Exportar PDF</a>
+            </div>
+          </div>
+
+          <hr>
+
+          <!-- Resumen del viaje -->
+          <div class="grid">
+            <article class="summary-card">
+              <h6>Vuelos</h6>
+              <p><strong>2</strong> reservados</p>
+              <small>México ⇄ Tokyo</small>
+            </article>
+            <article class="summary-card">
+              <h6>Alojamiento</h6>
+              <p><strong>4</strong> hoteles</p>
+              <small>Tokyo, Kyoto, Osaka</small>
+            </article>
+            <article class="summary-card">
+              <h6>Actividades</h6>
+              <p><strong>12</strong> programadas</p>
+              <small>Tours, museos, templos</small>
+            </article>
+            <article class="summary-card">
+              <h6>Presupuesto</h6>
+              <p><strong>$45,000</strong></p>
+              <small>Gastado: $32,500</small>
+            </article>
+          </div>
+
+          <hr>
+
+          <!-- Itinerario detallado -->
+          <section>
+            <h2>Itinerario Detallado</h2>
+            
+            <!-- Día 1 -->
+            <article class="day-card">
+              <div class="day-header">
+                <h3>Día 1 - 10 Octubre</h3>
+                <span class="day-location">México → Tokyo</span>
+              </div>
+              <div class="day-activities">
+                <div class="activity">
+                  <div class="activity-time">06:00</div>
+                  <div class="activity-content">
+                    <h4>Salida desde México</h4>
+                    <p>Vuelo AM 057 - Aeromexico</p>
+                    <p><small>Terminal 2, CDMX → Haneda Airport, Tokyo</small></p>
+                  </div>
+                  <div class="activity-status confirmed">Confirmado</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">15:30</div>
+                  <div class="activity-content">
+                    <h4>Llegada a Tokyo</h4>
+                    <p>Haneda Airport (+1 día por zona horaria)</p>
+                    <p><small>Recogida de equipaje y inmigración</small></p>
+                  </div>
+                  <div class="activity-status confirmed">Confirmado</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">18:00</div>
+                  <div class="activity-content">
+                    <h4>Check-in Hotel</h4>
+                    <p>Hotel Gracery Shinjuku</p>
+                    <p><small>1-19-1 Kabukicho, Shinjuku</small></p>
+                  </div>
+                  <div class="activity-status confirmed">Confirmado</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Día 2 -->
+            <article class="day-card">
+              <div class="day-header">
+                <h3>Día 2 - 11 Octubre</h3>
+                <span class="day-location">Tokyo - Shibuya & Harajuku</span>
+              </div>
+              <div class="day-activities">
+                <div class="activity">
+                  <div class="activity-time">09:00</div>
+                  <div class="activity-content">
+                    <h4>Desayuno en el hotel</h4>
+                    <p>Buffet japonés tradicional</p>
+                  </div>
+                  <div class="activity-status confirmed">Confirmado</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">10:30</div>
+                  <div class="activity-content">
+                    <h4>Cruce de Shibuya</h4>
+                    <p>Visita al cruce más famoso del mundo</p>
+                    <p><small>Foto en el mirador de Starbucks</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">14:00</div>
+                  <div class="activity-content">
+                    <h4>Distrito de Harajuku</h4>
+                    <p>Takeshita Street y Templo Meiji</p>
+                    <p><small>Compras y cultura kawaii</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">19:00</div>
+                  <div class="activity-content">
+                    <h4>Cena en Izakaya</h4>
+                    <p>Torikizoku - Cadena de izakayas populares</p>
+                    <p><small>Experiencia auténtica japonesa</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Día 3 -->
+            <article class="day-card">
+              <div class="day-header">
+                <h3>Día 3 - 12 Octubre</h3>
+                <span class="day-location">Tokyo - Asakusa & Akihabara</span>
+              </div>
+              <div class="day-activities">
+                <div class="activity">
+                  <div class="activity-time">09:00</div>
+                  <div class="activity-content">
+                    <h4>Templo Sensoji</h4>
+                    <p>Templo más antiguo de Tokyo en Asakusa</p>
+                    <p><small>Nakamise Street para souvenirs</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">14:00</div>
+                  <div class="activity-content">
+                    <h4>Distrito de Akihabara</h4>
+                    <p>Capital de la electrónica y anime</p>
+                    <p><small>Visita a Yodobashi Camera y maid cafés</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">18:00</div>
+                  <div class="activity-content">
+                    <h4>Tokyo Skytree</h4>
+                    <p>Torre de observación más alta de Japón</p>
+                    <p><small>Vista panorámica de la ciudad</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Día 4-7 resumen -->
+            <article class="day-card">
+              <div class="day-header">
+                <h3>Días 4-7</h3>
+                <span class="day-location">Tokyo → Kyoto</span>
+              </div>
+              <div class="day-activities">
+                <div class="activity">
+                  <div class="activity-time">07:00</div>
+                  <div class="activity-content">
+                    <h4>Shinkansen a Kyoto</h4>
+                    <p>Tren bala Tokyo → Kyoto (3h 15min)</p>
+                    <p><small>Experiencia en JR Pass</small></p>
+                  </div>
+                  <div class="activity-status confirmed">Confirmado</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">--:--</div>
+                  <div class="activity-content">
+                    <h4>Estancia en Kyoto</h4>
+                    <p>Fushimi Inari, Kiyomizu-dera, Distrito Gion</p>
+                    <p><small>Hotel: Traditional Ryokan Yoshikawa</small></p>
+                  </div>
+                  <div class="activity-status confirmed">Confirmado</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Días 8-15 -->
+            <article class="day-card">
+              <div class="day-header">
+                <h3>Días 8-15</h3>
+                <span class="day-location">Osaka, Nara, Hiroshima</span>
+              </div>
+              <div class="day-activities">
+                <div class="activity">
+                  <div class="activity-time">--:--</div>
+                  <div class="activity-content">
+                    <h4>Tour por Kansai</h4>
+                    <p>Osaka (Dotonbori, Castillo), Nara (Parque de ciervos), Hiroshima (Memorial)</p>
+                    <p><small>Hoteles variados según la ciudad</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Día 16 -->
+            <article class="day-card">
+              <div class="day-header">
+                <h3>Día 16 - 25 Octubre</h3>
+                <span class="day-location">Tokyo → México</span>
+              </div>
+              <div class="day-activities">
+                <div class="activity">
+                  <div class="activity-time">10:00</div>
+                  <div class="activity-content">
+                    <h4>Últimas compras</h4>
+                    <p>Tokyo Station y aeropuerto</p>
+                    <p><small>Souvenirs y productos duty-free</small></p>
+                  </div>
+                  <div class="activity-status pending">Pendiente</div>
+                </div>
+                <div class="activity">
+                  <div class="activity-time">16:30</div>
+                  <div class="activity-content">
+                    <h4>Vuelo de regreso</h4>
+                    <p>Vuelo AM 058 - Aeromexico</p>
+                    <p><small>Haneda Airport → CDMX Terminal 2</small></p>
+                  </div>
+                  <div class="activity-status confirmed">Confirmado</div>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Documentos y notas -->
+          <hr>
+          <section>
+            <h2>Documentos y Notas</h2>
+            <div class="grid">
+              <article>
+                <h4>Documentos Requeridos</h4>
+                <ul>
+                  <li>Pasaporte vigente (min. 6 meses)</li>
+                  <li>JR Pass (14 días)</li>
+                  <li>Seguro de viaje</li>
+                  <li>Reservaciones impresas</li>
+                </ul>
+              </article>
+              <article>
+                <h4>Notas Importantes</h4>
+                <ul>
+                  <li>Diferencia horaria: +14 horas</li>
+                  <li>Moneda: Yen japonés (¥)</li>
+                  <li>Idioma: Japonés (tener Google Translate)</li>
+                  <li>Propinas: No son necesarias</li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

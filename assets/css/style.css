@@ -1,0 +1,738 @@
+/* Estilos para la cabecera del contenido principal */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Grid layout personalizado para aside y main */
+.container > .grid {
+  grid-template-columns: 200px 1fr; /* Aside de 200px, main ocupa el resto */
+  gap: 2rem; /* Espacio entre aside y main */
+}
+
+/* Estilos para el aside */
+aside {
+  min-width: 180px; /* Ancho mínimo */
+  max-width: 220px; /* Ancho máximo */
+}
+
+/* Estilos para el main */
+main {
+  min-width: 0; /* Permite que se reduzca si es necesario */
+}
+
+/* Contenedor para la imagen de la tarjeta de viaje */
+.card-image {
+  background-color: #e3eaf3;
+  height: 150px;
+  width: calc(100% + 2rem); /* Compensa el padding del article */
+  border-radius: 0.5rem 0.5rem 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #546e7a;
+  font-weight: bold;
+  margin: -1rem -1rem 1rem -1rem; /* Compensa el padding del article */
+  overflow: hidden; /* Oculta partes de la imagen que se desborden */
+}
+
+/* Estilos para las imágenes dentro de las tarjetas */
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* La imagen cubre todo el contenedor manteniendo proporción */
+  object-position: center; /* Centra la imagen */
+}
+
+/* Estilos para las tarjetas de viaje */
+article {
+  padding: 1rem; /* Asegura padding interno suficiente */
+  box-sizing: border-box; /* Incluye padding en el ancho total */
+  overflow: hidden; /* Evita desbordamiento */
+}
+
+/* La imagen de la tarjeta debe ajustarse al contenedor */
+.card-image {
+  margin: -1rem -1rem 1rem -1rem; /* Compensa el padding del article */
+}
+
+/* Contenedor para los botones dentro de la tarjeta */
+.card-actions {
+  display: flex;
+  justify-content: space-between; /* Distribuye los botones uniformemente */
+  align-items: center; /* Alinea verticalmente al centro */
+  gap: 0.5rem; /* Espacio entre botones */
+  margin-top: 1rem; /* Espacio arriba de los botones */
+  margin-bottom: 0; /* Sin margen inferior */
+  width: 100%; /* Ocupa todo el ancho disponible */
+  box-sizing: border-box; /* Incluye padding en el ancho */
+  flex-wrap: wrap; /* Permite que los botones se envuelvan si es necesario */
+}
+
+/* Asegura que los botones se mantengan dentro del contenedor */
+.card-actions a[role="button"] {
+  flex: 1; /* Los botones ocupan el mismo espacio */
+  text-align: center; /* Centra el texto */
+  margin: 0; /* Sin márgenes externos */
+  padding: 0.5rem 0.25rem; /* Padding interno ajustado */
+  font-size: 0.85rem; /* Texto un poco más pequeño */
+  white-space: nowrap; /* Evita que el texto se divida en líneas */
+  min-width: 0; /* Permite que los botones se reduzcan */
+  overflow: hidden; /* Oculta desbordamiento */
+  text-overflow: ellipsis; /* Agrega ... si el texto es muy largo */
+}
+
+/* Estilos específicos para botones largos */
+.card-actions a[role="button"]:last-child {
+  flex: 1.2; /* Dale un poco más de espacio al último botón (Ver Itinerario) */
+}
+
+/* Estilos para la lista de eventos */
+.event-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.event-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--muted-border-color);
+}
+.event-list li:last-child {
+  border-bottom: none;
+}
+.event-list small {
+  color: var(--muted-color);
+}
+
+/* === ESTILOS PARA PÁGINA DE ITINERARIO === */
+
+/* Cabecera del itinerario */
+.itinerary-header {
+  margin-bottom: 2rem;
+}
+
+.trip-hero {
+  position: relative;
+  height: 300px;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  color: white;
+  padding: 2rem;
+}
+
+.hero-content hgroup h1 {
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.hero-content hgroup p {
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 1rem;
+}
+
+.trip-status label {
+  color: rgba(255,255,255,0.9);
+  font-size: 0.9rem;
+}
+
+.trip-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+/* Tarjetas de resumen */
+.summary-card {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.summary-card h6 {
+  color: var(--muted-color);
+  margin-bottom: 0.5rem;
+}
+
+.summary-card p {
+  margin-bottom: 0.25rem;
+}
+
+.summary-card small {
+  color: var(--muted-color);
+}
+
+/* Tarjetas de días */
+.day-card {
+  margin-bottom: 2rem;
+  padding: 0;
+  overflow: hidden;
+}
+
+.day-header {
+  background: var(--card-background-color);
+  border-bottom: 1px solid var(--muted-border-color);
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.day-header h3 {
+  margin: 0;
+  color: var(--primary);
+}
+
+.day-location {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.day-activities {
+  padding: 0;
+}
+
+/* Actividades individuales */
+.activity {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--muted-border-color);
+  align-items: start;
+}
+
+.activity:last-child {
+  border-bottom: none;
+}
+
+.activity-time {
+  font-weight: bold;
+  color: var(--primary);
+  font-size: 0.9rem;
+  padding-top: 0.2rem;
+}
+
+.activity-content h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+
+.activity-content p {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.activity-content small {
+  color: var(--muted-color);
+}
+
+/* Estados de actividades */
+.activity-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-align: center;
+  min-width: 80px;
+}
+
+.activity-status.confirmed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.activity-status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.activity-status.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .trip-actions {
+    flex-direction: column;
+  }
+  
+  .activity {
+    grid-template-columns: 60px 1fr;
+    gap: 0.75rem;
+  }
+  
+  .activity-status {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: 0.5rem;
+  }
+  
+  .hero-content {
+    padding: 1rem;
+  }
+}
+
+/* === ESTILOS PARA LANDING PAGE === */
+
+/* Navegación de landing */
+.landing-nav {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--muted-border-color);
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 6rem 0 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" patternUnits="userSpaceOnUse" width="100" height="100"><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  opacity: 0.3;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-text h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  color: white;
+}
+
+.hero-text .highlight {
+  background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.cta-primary {
+  background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+  border: none;
+  padding: 1rem 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  color: white !important;
+}
+
+.cta-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255, 107, 107, 0.3);
+}
+
+.cta-primary.large {
+  padding: 1.25rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 2rem;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.8rem;
+  color: #ffd93d;
+  margin-bottom: 0.25rem;
+}
+
+.stat span {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Hero Visual */
+.hero-visual {
+  position: relative;
+}
+
+.hero-dashboard {
+  position: relative;
+  background: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
+}
+
+.dashboard-preview {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.floating-card {
+  position: absolute;
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  color: var(--color);
+  animation: float 3s ease-in-out infinite;
+}
+
+.floating-card h6 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.8rem;
+  color: var(--muted-color);
+}
+
+.floating-card p {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color);
+}
+
+.card-1 {
+  top: 20px;
+  right: -20px;
+  animation-delay: 0s;
+}
+
+.card-2 {
+  bottom: 100px;
+  left: -30px;
+  animation-delay: 1s;
+}
+
+.card-3 {
+  bottom: 20px;
+  right: -10px;
+  animation-delay: 2s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Secciones */
+.features-section, .testimonials-section {
+  padding: 5rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--color);
+}
+
+.section-header p {
+  font-size: 1.1rem;
+  color: var(--muted-color);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-card h3 {
+  margin-bottom: 1rem;
+  color: var(--color);
+}
+
+.feature-card p {
+  margin-bottom: 1.5rem;
+  color: var(--muted-color);
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.feature-list li {
+  padding: 0.5rem 0;
+  position: relative;
+  padding-left: 1.5rem;
+  color: var(--muted-color);
+}
+
+.feature-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #4ade80;
+  font-weight: bold;
+}
+
+/* Testimonials */
+.testimonials-section {
+  background: var(--card-background-color);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.testimonial {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-content p {
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  color: var(--color);
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.author-avatar {
+  width: 50px;
+  height: 50px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.author-info strong {
+  display: block;
+  color: var(--color);
+}
+
+.author-info span {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+}
+
+/* CTA Final */
+.final-cta-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.cta-actions {
+  margin-bottom: 1rem;
+}
+
+.cta-note {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 1rem;
+}
+
+/* Footer */
+.landing-footer {
+  background: #1a1a1a;
+  color: white;
+  padding: 3rem 0 1rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.footer-brand strong {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.footer-brand p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 0.5rem;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.footer-column h6 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-column a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-column a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 1rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+/* Responsive para landing */
+@media (max-width: 768px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-actions {
+    flex-direction: column;
+  }
+  
+  .hero-stats {
+    justify-content: center;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .footer-links {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
